@@ -1,22 +1,26 @@
-# Mail Server Project
+# 📬 Mail Server Project (Socket + Docker)
 
-Simple client-server mail system built in Python.
+A lightweight **custom mail server system** built in Python using raw sockets and Docker.  
+This project simulates core mail delivery concepts including message routing, storage, and retrieval.
 
-## What it does
-- Send messages between users
-- Save messages into inbox files
-- List messages for a user
+---
 
-## How to run
+## 🚀 Features
 
-Start server:
-python3 server.py
+- Custom TCP socket-based communication
+- Client → Server message sending
+- Message storage system
+- Message listing per user
+- Identity check system
+- Fully Dockerized deployment
+- Works both locally and in containers
 
-Send message:
-python3 client.py send 127.0.0.1 5000 user1 user2 test hello
+---
 
-List messages:
-python3 client.py list 127.0.0.1 5000 user2
+## 🏗 Architecture
 
-## Environment
-Built and tested in VMware Ubuntu
+Client (CLI) → Socket → Server → Message Handler → Storage (messages/)
+
+---
+
+##

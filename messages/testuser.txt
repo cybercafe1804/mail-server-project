@@ -1,0 +1,4 @@
+From: alice
+Subject: hello
+Message: this is a test message
+---
