@@ -2,3 +2,7 @@ From: alice
 Subject: hello
 Message: this is a test message
 ---
+From: alice
+Subject: hello
+Message: this is a test message
+---
